@@ -35,3 +35,7 @@ yarn-error.*
 
 # typescript
 *.tsbuildinfo
+
+# Firebase
+fcmtoken-66f7d-firebase-adminsdk-fbsvc-262d205c4f.json
+google-services.json
